@@ -1,0 +1,10 @@
+{
+  "name": "telegram-casino-bot",
+  "version": "1.0.0",
+  "description": "Telegram Casino & PvP Duel Bot with aiohttp Web Dashboard",
+  "main": "main.py",
+  "scripts": {
+    "start": "python3 main.py",
+    "dev": "python3 main.py"
+  }
+}

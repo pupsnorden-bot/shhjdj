@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Casino & PvP Duel Bot",
+  "description": "Игровой бот для Telegram на aiogram 3.x и SQLAlchemy с азартными играми, PvP-дуэлями, переводами монет и интерактивной веб-панелью",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
